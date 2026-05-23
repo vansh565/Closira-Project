@@ -39,7 +39,9 @@ pip install -r requirements.txt
 ### 2. Set your Mistral API key
 
 ```bash
-export MISTRAL_API_KEY="your_key_here" create Api
+Create env 
+
+export MISTRAL_API_KEY="your_key_here"// create Api
 ```
 
 Get your key at: https://console.mistral.ai
