@@ -1,0 +1,32 @@
+{
+  "session_id": "20260523_052357",
+  "transcript": [
+    {
+      "speaker": "Customer",
+      "text": "Do you offer laser hair removal?",
+      "timestamp": "2026-05-23T05:23:57.985518"
+    },
+    {
+      "speaker": "Bloom",
+      "text": "Thank you for your enquiry! At Bloom Aesthetics Clinic, we currently offer Botox, fillers, and free initial consultations. Unfortunately, we don't have information about laser hair removal services. Would you like to know more about our available treatments or book a consultation?",
+      "timestamp": "2026-05-23T05:23:59.277923"
+    },
+    {
+      "speaker": "Customer",
+      "text": "What about skin peels or microneedling?",
+      "timestamp": "2026-05-23T05:23:59.277923"
+    },
+    {
+      "speaker": "Bloom",
+      "text": "Thank you for your enquiry! At Bloom Aesthetics Clinic, we currently offer Botox, fillers, and free initial consultations. Unfortunately, we don't have information about skin peels or microneedling services. Would you like to know more about our available treatments or book a consultation?",
+      "timestamp": "2026-05-23T05:24:00.404553"
+    },
+    {
+      "speaker": "Customer",
+      "text": "Okay thanks, bye",
+      "timestamp": "2026-05-23T05:24:00.406556"
+    }
+  ],
+  "qualification_data": {},
+  "escalation_log": []
+}

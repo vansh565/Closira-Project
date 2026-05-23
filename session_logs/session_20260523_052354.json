@@ -1,0 +1,32 @@
+{
+  "session_id": "20260523_052354",
+  "transcript": [
+    {
+      "speaker": "Customer",
+      "text": "Hi, I'd like to know about your Botox prices.",
+      "timestamp": "2026-05-23T05:23:54.683254"
+    },
+    {
+      "speaker": "Bloom",
+      "text": "Our Botox treatments start from \u00a3200. Would you like to know more about the treatment or book a free consultation?",
+      "timestamp": "2026-05-23T05:23:55.591014"
+    },
+    {
+      "speaker": "Customer",
+      "text": "And how do I book an appointment?",
+      "timestamp": "2026-05-23T05:23:55.591014"
+    },
+    {
+      "speaker": "Bloom",
+      "text": "You can book an appointment through our website at www.bloomaesthetics.co.uk or via WhatsApp at +44 7000 123456. Would you like any further details?",
+      "timestamp": "2026-05-23T05:23:56.622326"
+    },
+    {
+      "speaker": "Customer",
+      "text": "Great, thanks! bye",
+      "timestamp": "2026-05-23T05:23:56.623328"
+    }
+  ],
+  "qualification_data": {},
+  "escalation_log": []
+}

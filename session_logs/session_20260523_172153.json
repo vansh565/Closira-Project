@@ -1,0 +1,22 @@
+{
+  "session_id": "20260523_172153",
+  "transcript": [
+    {
+      "speaker": "Customer",
+      "text": "do you offere hair removal",
+      "timestamp": "2026-05-23T17:22:09.943476"
+    },
+    {
+      "speaker": "Bloom",
+      "text": "Thank you for your enquiry! At Bloom Aesthetics Clinic, we currently offer Botox, fillers, and free initial consultations. We don't have information about hair removal services.",
+      "timestamp": "2026-05-23T17:22:15.274847"
+    },
+    {
+      "speaker": "Customer",
+      "text": "ok bye",
+      "timestamp": "2026-05-23T17:22:22.021545"
+    }
+  ],
+  "qualification_data": {},
+  "escalation_log": []
+}
